@@ -114,4 +114,8 @@ dotnet publish MultiSteam\MultiSteam.csproj -p:PublishProfile=FolderProfile
 
 ## Important Note
 
-Please check the rules for **Steam** and for **each individual game** before running multiple accounts at the same time. Some games allow it and some do not — you are responsible for following the terms of service for the games you play. Additionally, and this is important, I've paid homage to a group from the late 90's who called themselves CORE (Challenge of Reverse Engineering); enjoy the information page (button on the bottom right in the status bar).
+Please check the rules for **Steam** and for **each individual game** before running multiple accounts at the same time. Some games allow it and some do not — you are responsible for following the terms of service for the games you play. 
+
+---
+
+Additionally, and this is important, I've paid homage to a group from the late 90's who called themselves CORE (Challenge of Reverse Engineering); enjoy the information page (button on the bottom right in the status bar).
