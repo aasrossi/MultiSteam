@@ -114,4 +114,10 @@ dotnet publish MultiSteam\MultiSteam.csproj -p:PublishProfile=FolderProfile
 
 ## Important Note
 
-Please check the rules for **Steam** and for **each individual game** before running multiple accounts at the same time. Some games allow it and some do not — you are responsible for following the terms of service for the games you play.
+Please check the rules for **Steam** and for **each individual game** before running multiple accounts at the same time. Some games allow it and some do not — you are responsible for following the terms of service. 
+
+---
+
+## Legal Disclaimer
+
+I take zero responsibility if you lose your Steam account and/ or lose access to your games through Steam. You've been warned about the implications. Using a VPN and a second windows account does protect you a lot more than you think. However just don't brag about using this tool. It won't take much for Steam to create a patch to prevent this tool from being used. If such a patch does happen, I will update this program as needed.
