@@ -9,6 +9,17 @@ This is a simple Windows program that lets you play **two (2) Steam accounts** a
 
 I have been playing Massively Multiplayer Online Role-Playing Games (MMO/ MMORPG) and Survival Craft games (they are essentially one in the same in my opinion) since the late 1990s. Everyone that I have met in this lifestyle/ hobby all use mule characters (characters that one might use to store a lot of collectibles or use as an alternate secondary character that fights alongside their main). For some reason a lot of gaming companies, and gaming distribution companies, do not condone the practice; citing that it gives players an unfair advantage; well, I don't know anyone with a mule character who can say their gameplay was elevated by using one or that it gave them an edge over other players in a game. Anyway, this program was created to circumvent Steam's attempt at preventing hardcore players from having mules. I mean, why should we buy a new PC or mini-pc just to utilize a second account?!
 
+<br>
+
+## Screenshots
+
+### MultiSteam UI
+
+<img width="651" height="655" alt="image" src="https://github.com/user-attachments/assets/513c7d34-5775-47f7-8dda-a6afa2c0a4c9" />
+
+
+<br><br>
+
 ---
 
 ## Why Use MultiSteam?
