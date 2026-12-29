@@ -1,6 +1,6 @@
 ## AI & Development Process Disclaimer
 
-AI coding tools were used during development strictly as supervised implementation assistants — **not** as an autonomous code generator. Every part of NitroDock was architected, directed, and reviewed by the project author under a strict engineering workflow:
+AI coding tools were used during development strictly as supervised implementation assistants — **not** as an autonomous code generator. Every part of MultiSteam was architected, directed, and reviewed by the project author under a strict engineering workflow:
 
 - **Human-led architecture and scope:** All design decisions, feature specs, UI layouts, and technical boundaries were defined by the author and broken into small, focused work chunks.
 
